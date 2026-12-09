@@ -1,10 +1,10 @@
 # Tiny Tapeout project information (Wokwi project)
 project:
   wokwi_id: "482648705778963457" # Set this to the ID of your Wokwi project (the number from the project's URL)
-  title: "damien wee" # Project title
+  title: "TinyBeat - Music Reactive Pattern Generator" # Project title
   author: "Damien Wee" # Your name
   discord: "" # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description: "i dunno" # One line description of what your project does
+  description: "Clocked 4-bit pseudo-random pattern generator with a selectable direct-input display mode" # One line description of what your project does
   language: "Wokwi" # other examples include SystemVerilog, Amaranth, VHDL, etc
   clock_hz: 0 # Clock frequency in Hz (or 0 if not applicable)
 
